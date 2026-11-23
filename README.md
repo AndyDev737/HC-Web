@@ -24,8 +24,7 @@ La aplicación reúne:
   Otros e Inglés.
 - **Más de 1.600 melodías** para escuchar.
 - **Una colección de partituras en PDF vectorial de 793 páginas.**
-- **La Biblia Reina-Valera 1960 completa:** 66 libros, 1.189 capítulos y
-  31.104 versículos.
+- **La Biblia Reina-Valera 1960 y la King James Version:** 66 libros, 1.189 capítulos y más de 31.000 versículos cada una.
 
 ### 🔎 Encuentra ese himno que tienes en mente
 
@@ -42,9 +41,7 @@ Una vista previa te permite reconocer el himno antes de abrirlo.
 
 ### 📖 Estudia la Biblia en el mismo lugar
 
-Recorre los libros y capítulos de la **RVR1960**, sigue referencias cruzadas y
-encuentra himnos que citan el capítulo que estás leyendo. Guarda notas privadas
-y versículos favoritos con colores personalizados.
+Recorre los libros y capítulos de la **RVR1960** o la **KJV**, cambia de versión con un selector, sigue referencias cruzadas y encuentra himnos que citan el capítulo que estás leyendo. Guarda notas privadas y versículos favoritos con colores personalizados; se comparten entre ambas versiones.
 
 ### 💜 Haz tuyo el himnario
 
@@ -101,12 +98,17 @@ También encontrarás:
 
 ## 🏷️ Versión
 
-**Versión web: `3.2.1`**
+**Versión web: `3.7.0`**
 
 ## Historial de versiones
 
 Resumen de las novedades publicadas en la aplicación:
 
+- **3.7.0** — Autores, compositores y traductores enlazan con sus índices; las citas de himnos en Inglés muestran la KJV.
+- **3.6.x** — Índices de autores, compositores y traductores con alias y asociaciones; búsqueda y filtros por sección en todos los índices de créditos; mejoras en la sincronización offline y en la ficha del himno.
+- **3.5.0** — Nuevo índice de melodías con búsqueda desde el detalle, búsqueda por número dentro del himno, menú contextual para copiar fragmentos y mejoras de reproducción.
+- **3.4.0** — Los resultados de búsqueda se muestran en páginas de 50 en cualquier sección o en «Todas»; la página se conserva al abrir un himno y volver atrás.
+- **3.3.0** — La Biblia incorpora la King James Version (KJV) junto a la Reina-Valera 1960, con selector de versión, nombres de libro en inglés y notas y favoritos compartidos por versículo.
 - **3.2.1** — Las melodías y partituras descargadas se conservan entre actualizaciones; la descarga completa añade automáticamente solo los recursos nuevos.
 - **3.2.0** — El catálogo se organiza en páginas de 50 himnos; se añadieron dos himnos a Otros y cuatro a Inglés con sus pistas MIDI.
 - **3.1.1** — Safari en iPhone ahora muestra los pasos para añadir la app a la pantalla de inicio; el acceso a las opciones offline indica que permite configurar las descargas.
