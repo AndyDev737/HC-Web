@@ -98,12 +98,13 @@ También encontrarás:
 
 ## 🏷️ Versión
 
-**Versión web: `3.7.0`**
+**Versión web: `3.7.1`**
 
 ## Historial de versiones
 
 Resumen de las novedades publicadas en la aplicación:
 
+- **3.7.1** — Mejoras de navegación y títulos en móviles; vistas previas bíblicas con cambio de versión y copia de versículos; menú contextual propio para copiar texto seleccionado.
 - **3.7.0** — Autores, compositores y traductores enlazan con sus índices; las citas de himnos en Inglés muestran la KJV.
 - **3.6.x** — Índices de autores, compositores y traductores con alias y asociaciones; búsqueda y filtros por sección en todos los índices de créditos; mejoras en la sincronización offline y en la ficha del himno.
 - **3.5.0** — Nuevo índice de melodías con búsqueda desde el detalle, búsqueda por número dentro del himno, menú contextual para copiar fragmentos y mejoras de reproducción.
