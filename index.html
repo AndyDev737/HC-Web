@@ -6,13 +6,13 @@
     <meta name="theme-color" content="#201d50" />
     <meta
       name="description"
-      content="Un himnario virtual para buscar, leer y escuchar más de 1.500 himnos y cánticos del Evangelio, con Biblia RVR1960 y King James Version (KJV), partituras y melodías sin conexión."
+      content="Un himnario virtual para buscar, leer y escuchar más de 1.500 himnos y cánticos del Evangelio, crear tarjetas para compartir, consultar la Biblia y usarlo sin conexión."
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Himnos y Cánticos del Evangelio" />
     <meta
       property="og:description"
-      content="Más ligero, más rápido y en todos tus dispositivos. Himnos, Biblia RVR1960 y King James Version (KJV), partituras y melodías, también sin conexión."
+      content="Más de 1.500 himnos, Biblia RVR1960 y KJV, partituras y melodías sin conexión. Crea imágenes para compartir himnos y pasajes bíblicos."
     />
     <meta property="og:image" content="assets/app-mark.png" />
     <title>Himnos y Cánticos del Evangelio</title>
@@ -57,6 +57,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
         <a href="#experiencia">La experiencia</a>
         <a href="#biblia">La Biblia</a>
+        <a href="#tarjetas">Tarjetas</a>
         <a href="#historia">La historia</a>
         <a
           class="nav-app"
@@ -435,6 +436,96 @@
               <span class="note-chip note-chip-coral">Favorito</span>
               <span class="note-chip note-chip-neutral">En estudio</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="share-cards" id="tarjetas" aria-labelledby="share-cards-title">
+        <div class="share-cards-inner section-wrap">
+          <div class="share-cards-copy">
+            <p class="eyebrow">Tarjetas para compartir</p>
+            <h2 id="share-cards-title">Crea imágenes con himnos y versículos.</h2>
+            <p class="share-cards-intro">
+              Elige estrofas de un himno o un versículo o rango del capítulo
+              abierto. Personaliza los colores y el formato; comparte o descarga
+              la imagen en PNG o JPEG.
+            </p>
+            <ul class="share-cards-details">
+              <li>
+                <strong>Himnos</strong>
+                <span>Selecciona las estrofas que quieres compartir.</span>
+              </li>
+              <li>
+                <strong>Biblia</strong>
+                <span>La tarjeta conserva la referencia y la versión.</span>
+              </li>
+            </ul>
+            <p class="share-cards-formats">
+              Cuadrado 1:1 · Retrato 4:5 · Vertical 9:16 · Apaisado 16:9
+            </p>
+            <a
+              class="button button-lime"
+              data-app-link
+              href="https://himnos-y-canticos-del-evangelio.pages.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              Abrir el himnario
+            </a>
+            <p class="share-cards-note">
+              El fondo que elijas se procesa en este dispositivo y no se guarda.
+            </p>
+          </div>
+
+          <div class="share-cards-preview">
+            <article
+              class="share-card-preview share-card-preview--hymn"
+              aria-labelledby="share-hymn-title"
+            >
+              <div class="share-card-preview-head">
+                <span>Himno</span>
+                <span>Otros 145</span>
+              </div>
+              <h3 id="share-hymn-title">¡Divina gracia!</h3>
+              <blockquote class="share-card-quote">
+                ¡Divina gracia! Don de amor;<br />
+                cuitado me salvó.
+              </blockquote>
+              <div class="share-card-preview-mark">
+                <img
+                  src="assets/app-mark.png"
+                  alt=""
+                  width="28"
+                  height="28"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article
+              class="share-card-preview share-card-preview--bible"
+              aria-labelledby="share-bible-title"
+            >
+              <div class="share-card-preview-head">
+                <span>Biblia</span>
+                <span>KJV</span>
+              </div>
+              <h3 id="share-bible-title">John 3:16</h3>
+              <blockquote class="share-card-quote">
+                For God so loved the world, that he gave his only begotten Son,
+                that whosoever believeth in him should not perish, but have
+                everlasting life.
+              </blockquote>
+              <div class="share-card-preview-mark">
+                <img
+                  src="assets/app-mark.png"
+                  alt=""
+                  width="28"
+                  height="28"
+                  loading="lazy"
+                />
+              </div>
+            </article>
           </div>
         </div>
       </section>

@@ -25,6 +25,7 @@ La aplicación reúne:
 - **Más de 1.600 melodías** para escuchar.
 - **Una colección de partituras en PDF vectorial de 793 páginas.**
 - **La Biblia Reina-Valera 1960 y la King James Version:** 66 libros, 1.189 capítulos y más de 31.000 versículos cada una.
+- **Tarjetas para compartir:** crea imágenes con estrofas de himnos o versículos y rangos del capítulo bíblico abierto; personaliza el formato y la apariencia, y expórtalas o compártelas en PNG o JPEG.
 
 ### 🔎 Encuentra ese himno que tienes en mente
 
@@ -98,12 +99,16 @@ También encontrarás:
 
 ## 🏷️ Versión
 
-**Versión web: `3.7.1`**
+**Versión web: `3.10.3`**
 
 ## Historial de versiones
 
 Resumen de las novedades publicadas en la aplicación:
 
+- **3.10.3** — Mejoras de navegación móvil, retorno al catálogo y presentación de la portada.
+- **3.10.2** — Ajustes de alineación para la paginación en pantallas pequeñas.
+- **3.10.1** — Tarjetas para compartir versículos o rangos bíblicos con su referencia y versión.
+- **3.10.0** — Tarjetas para compartir himnos con selección de estrofas y personalización de formato y apariencia.
 - **3.7.1** — Mejoras de navegación y títulos en móviles; vistas previas bíblicas con cambio de versión y copia de versículos; menú contextual propio para copiar texto seleccionado.
 - **3.7.0** — Autores, compositores y traductores enlazan con sus índices; las citas de himnos en Inglés muestran la KJV.
 - **3.6.x** — Índices de autores, compositores y traductores con alias y asociaciones; búsqueda y filtros por sección en todos los índices de créditos; mejoras en la sincronización offline y en la ficha del himno.

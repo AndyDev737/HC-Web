@@ -2068,6 +2068,184 @@ svg {
   line-height: 1.65;
 }
 
+.share-cards {
+  padding: clamp(82px, 10vw, 126px) 0;
+  background: var(--white);
+}
+
+.share-cards-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(42px, 7vw, 96px);
+}
+
+.share-cards-copy .eyebrow {
+  margin-bottom: 16px;
+  color: #6259c1;
+}
+
+.share-cards-copy h2 {
+  max-width: 620px;
+  margin: 0;
+  font-size: clamp(40px, 5.5vw, 66px);
+  font-weight: 730;
+  letter-spacing: -0.075em;
+  line-height: 0.99;
+}
+
+.share-cards-intro {
+  max-width: 540px;
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.share-cards-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 28px 0 0;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.share-cards-details li {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.share-cards-details strong {
+  font-size: 15px;
+  font-weight: 720;
+}
+
+.share-cards-details span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.share-cards-formats {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.share-cards-copy > .button {
+  margin-top: 24px;
+}
+
+.share-cards-note {
+  max-width: 390px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.share-cards-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(12px, 1.7vw, 22px);
+  min-width: 0;
+}
+
+.share-card-preview {
+  --share-card-background: #f1f2ed;
+  --share-card-text: #17211c;
+  --share-card-accent: #5a50c7;
+  --share-card-line: rgb(23 33 28 / 20%);
+  aspect-ratio: 4 / 5;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(18px, 2.2vw, 28px);
+  background: var(--share-card-background);
+  color: var(--share-card-text);
+}
+
+.share-card-preview--bible {
+  --share-card-background: #101413;
+  --share-card-text: #e8ebe3;
+  --share-card-accent: var(--lime);
+  --share-card-line: rgb(232 235 227 / 24%);
+}
+
+.share-card-preview-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--share-card-line);
+  color: var(--share-card-accent);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.share-card-preview h3 {
+  margin: 30px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(19px, 2vw, 27px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.share-card-preview--bible h3 {
+  font-family: var(--font);
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.share-card-quote {
+  margin: 14px 0 auto;
+  padding-inline-start: 14px;
+  border-inline-start: 2px solid var(--share-card-accent);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 1.5;
+}
+
+.share-card-preview-mark {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.share-card-preview-mark img {
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--violet);
+  object-fit: contain;
+}
+
+@media (max-width: 1120px) {
+  .share-cards-inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .share-cards-copy {
+    max-width: 720px;
+  }
+
+  .share-cards-preview {
+    width: min(720px, 100%);
+    justify-self: center;
+  }
+}
+
 @media (max-width: 1000px) {
   .hero-inner {
     grid-template-columns: minmax(0, 1fr) minmax(340px, 0.9fr);
@@ -2724,6 +2902,22 @@ svg {
     padding: 22px 22px 25px;
   }
 
+  .share-cards {
+    padding: 66px 0;
+  }
+
+  .share-cards-inner {
+    gap: 36px;
+  }
+
+  .share-cards-preview {
+    gap: 12px;
+  }
+
+  .share-card-preview {
+    padding: 20px;
+  }
+
   .music-number {
     margin-bottom: 18px;
   }
@@ -2786,6 +2980,30 @@ svg {
   .music {
     padding-top: 70px;
     padding-bottom: 78px;
+  }
+
+  .share-cards {
+    padding: 58px 0;
+  }
+
+  .share-cards-copy h2 {
+    font-size: clamp(38px, 10.5vw, 52px);
+  }
+
+  .share-cards-details {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 22px;
+    padding-top: 18px;
+  }
+
+  .share-cards-preview {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .share-card-preview {
+    padding: 24px;
   }
 }
 
